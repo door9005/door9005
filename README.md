@@ -1,16 +1,26 @@
-## Hi there 👋
+### Привет! Я начинающий разработчик 👋
 
-<!--
-**door9005/door9005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Меня зовут **Сержик** (ник на GitHub — **door9005**). Сейчас я активно изучаю веб-разработку, программирование на **Python** и уверенно владею системой контроля версий **Git / GitHub**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Мои навыки и инструменты
+* **Языки и веб:** Python, HTML5, CSS3, JavaScript (базовый)
+* **Инструменты:** Git, GitHub, Git Bash, VS Code
+* **Что умею в Git:** работа с ветками, Pull Request, решение конфликтов слияния, настройка `.gitignore`, откат изменений (`revert`, `reset`, `restore`) и базовый CI/CD (GitHub Actions)
+
+---
+
+### 🚀 Мои учебные проекты
+* **[my-first-project](https://github.com/door9005/my-first-project)** — мой основной тренировочный репозиторий, где я отработал все командные сценарии Git.
+* **[day1-intensive](https://github.com)** — верстка базовой структуры сайта с использованием HTML и CSS.
+
+---
+
+### 📫 Как со мной связаться
+* **Telegram:** [@ваш_ник_в_телеграм](https://t.me)
+* **Email:** mane.khachatryan.12@mail.ru
+
+---
+
+![Статистика GitHub](https://vercel.app)
