@@ -18,7 +18,7 @@
 ---
 
 ### 📫 Как со мной связаться
-* **Telegram:** [@ваш_ник_в_телеграм](https://t.me)
+* **Telegram:** [@Aswewq](https://t.me)
 * **Email:** mane.khachatryan.12@mail.ru
 
 ---
