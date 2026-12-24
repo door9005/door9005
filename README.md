@@ -18,6 +18,12 @@
 
 *Огромное спасибо каждому за вклад и интерес к моим проектам!* 🙏
 
+👋 Show your support and say thanks! If my stuff helped you — feel free to thank me with a donation. Your support means a lot and inspires me to make more awesome open tools!
+
+Card number: 2202 2088 5148 7612
+
+🙏 Huge thanks to everyone for your contribution and interest in my projects!
+
 ---
 
 ### 📫 Связь и заказы
